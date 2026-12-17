@@ -14,3 +14,7 @@ client/node_modules
 server/node_modules
 client/dist
 server/dist
+
+# User-uploaded files (avatars) stay out of git
+server/uploads/*
+!server/uploads/.gitkeep

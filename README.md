@@ -6,7 +6,7 @@ Built as a final project by Jeet Vaidya and Gabriel Unigwe.
 
 ## Status
 
-**Complete** — full site delivered for the 50% milestone (April 2026). All baseline objectives are implemented: accounts, discussions, comments with async updates, resources with upvotes, meetups with RSVPs and feedback, search, and an admin dashboard. The project is dockerized and can be brought up with a single command.
+**Complete** — final project for COSC 360, delivered April 2026. All objectives are implemented: accounts, discussions, comments with async updates, resources with upvotes, meetups with RSVPs and feedback, search, and an admin dashboard. The project is dockerized and can be brought up with a single command.
 
 ## Repo layout
 
