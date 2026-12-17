@@ -155,5 +155,5 @@ The seed is a no-op if the `users` collection already has data.
 
 ## Authors
 
-- **Jeet Vaidya** — Student #40955866 — [@JeetVaidya1](https://github.com/JeetVaidya1)
-- **Gabriel Unigwe** — Student #71577399 — [@UnigweG](https://github.com/UnigweG)
+- **Jeet Vaidya** — [@JeetVaidya1](https://github.com/JeetVaidya1)
+- **Gabriel Unigwe** — [@UnigweG](https://github.com/UnigweG)
